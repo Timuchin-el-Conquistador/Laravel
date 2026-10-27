@@ -1,0 +1,28 @@
+.login,
+.registration {
+    max-width: 480px;
+    margin: 48px auto;
+    padding: 32px;
+    background-color: var(--mui-palette-background-paper);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    &__description,
+    &__terms {
+        color: var(--mui-palette-text-secondary);
+    }
+
+    &__terms {
+        line-height: 1.5;
+    }
+
+    &__submit {
+        margin-top: 0;
+    }
+}
